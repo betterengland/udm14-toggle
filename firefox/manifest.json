@@ -1,0 +1,49 @@
+{
+  "manifest_version": 3,
+  "name": "Web Only Toggle (udm=14)",
+  "version": "1.1.0",
+  "description": "One click switches Google (&udm=14) and Brave Search (no-AI site) to plain results, and back.",
+  "permissions": [
+    "declarativeNetRequest",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://www.google.com/*",
+    "https://search.brave.com/*",
+    "https://noai.search.brave.com/*"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "action": {
+    "default_title": "Web Only: ON (click to turn off)",
+    "default_icon": {
+      "16": "icons/on-16.png",
+      "32": "icons/on-32.png",
+      "48": "icons/on-48.png",
+      "128": "icons/on-128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/on-16.png",
+    "32": "icons/on-32.png",
+    "48": "icons/on-48.png",
+    "128": "icons/on-128.png"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+W"
+      },
+      "description": "Toggle Web Only on/off"
+    }
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "web-only-toggle@betterengland.com",
+      "strict_min_version": "128.0"
+    }
+  }
+}
